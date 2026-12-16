@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-14 20:33",
-  "total_jobs_analyzed": 308,
+  "last_updated": "2026-12-16 00:06",
+  "total_jobs_analyzed": 314,
   "avg_salaries_eur": {
     "Greece": 25100,
-    "Europe & UK": 117262,
-    "North America": 155442,
-    "Worldwide": 159240
+    "Europe & UK": 156825,
+    "North America": 149791,
+    "Worldwide": 148715
   },
   "avg_salaries_net": {
     "Greece": 1255,
-    "Europe & UK": 5863,
-    "North America": 9067,
-    "Worldwide": 9289
+    "Europe & UK": 7841,
+    "North America": 8737,
+    "Worldwide": 8675
   },
   "top_greek_companies": [
     {
@@ -49,70 +49,70 @@
     "Programming Languages": [
       {
         "skill": "Python",
-        "count": 129,
-        "percentage": 41.9,
+        "count": 130,
+        "percentage": 41.4,
         "trend": 0
       },
       {
         "skill": "SQL",
-        "count": 97,
-        "percentage": 31.5,
+        "count": 96,
+        "percentage": 30.6,
         "trend": 0
       },
       {
         "skill": "JavaScript",
-        "count": 52,
-        "percentage": 16.9,
+        "count": 54,
+        "percentage": 17.2,
         "trend": 0
       },
       {
         "skill": "Go",
-        "count": 48,
-        "percentage": 15.6,
+        "count": 46,
+        "percentage": 14.6,
         "trend": 0
       },
       {
         "skill": "C++",
-        "count": 18,
-        "percentage": 5.8,
+        "count": 17,
+        "percentage": 5.4,
         "trend": 0
       },
       {
         "skill": "Java",
-        "count": 11,
-        "percentage": 3.6,
+        "count": 10,
+        "percentage": 3.2,
         "trend": 0
       }
     ],
     "AI & Machine Learning": [
       {
         "skill": "RAG",
-        "count": 191,
-        "percentage": 62.0,
+        "count": 189,
+        "percentage": 60.2,
         "trend": 0
       },
       {
         "skill": "LLM",
-        "count": 68,
-        "percentage": 22.1,
+        "count": 69,
+        "percentage": 22.0,
         "trend": 0
       },
       {
         "skill": "PyTorch",
-        "count": 20,
-        "percentage": 6.5,
+        "count": 19,
+        "percentage": 6.1,
         "trend": 0
       },
       {
         "skill": "LangChain",
-        "count": 16,
-        "percentage": 5.2,
+        "count": 14,
+        "percentage": 4.5,
         "trend": 0
       },
       {
         "skill": "TensorFlow",
         "count": 7,
-        "percentage": 2.3,
+        "percentage": 2.2,
         "trend": 0
       },
       {
@@ -143,62 +143,62 @@
     "Cloud & MLOps": [
       {
         "skill": "Git",
-        "count": 109,
-        "percentage": 35.4,
+        "count": 118,
+        "percentage": 37.6,
         "trend": 0
       },
       {
         "skill": "AWS",
-        "count": 91,
-        "percentage": 29.5,
+        "count": 97,
+        "percentage": 30.9,
         "trend": 0
       },
       {
         "skill": "Kubernetes",
         "count": 37,
-        "percentage": 12.0,
-        "trend": 0
-      },
-      {
-        "skill": "GCP",
-        "count": 33,
-        "percentage": 10.7,
+        "percentage": 11.8,
         "trend": 0
       },
       {
         "skill": "Azure",
-        "count": 33,
-        "percentage": 10.7,
+        "count": 36,
+        "percentage": 11.5,
+        "trend": 0
+      },
+      {
+        "skill": "GCP",
+        "count": 35,
+        "percentage": 11.1,
         "trend": 0
       },
       {
         "skill": "Docker",
-        "count": 25,
-        "percentage": 8.1,
+        "count": 27,
+        "percentage": 8.6,
         "trend": 0
       },
       {
         "skill": "Snowflake",
-        "count": 21,
-        "percentage": 6.8,
+        "count": 19,
+        "percentage": 6.1,
         "trend": 0
       },
       {
         "skill": "Tableau",
-        "count": 18,
-        "percentage": 5.8,
+        "count": 17,
+        "percentage": 5.4,
         "trend": 0
       },
       {
         "skill": "Spark",
-        "count": 17,
-        "percentage": 5.5,
+        "count": 15,
+        "percentage": 4.8,
         "trend": 0
       },
       {
         "skill": "Airflow",
-        "count": 11,
-        "percentage": 3.6,
+        "count": 13,
+        "percentage": 4.1,
         "trend": 0
       },
       {
@@ -370,7 +370,7 @@
       "_score": 1
     },
     {
-      "title": "Pricing Analyst",
+      "title": "Revenue Management Analyst",
       "company": "Welcomepickups",
       "url": "https://apply.workable.com/welcomepickups/j/3346012F6E/",
       "region": "Greece",
