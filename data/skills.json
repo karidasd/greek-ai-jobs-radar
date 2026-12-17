@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-16 15:11",
-  "total_jobs_analyzed": 313,
+  "last_updated": "2026-12-17 10:50",
+  "total_jobs_analyzed": 299,
   "avg_salaries_eur": {
     "Greece": 36733,
-    "Europe & UK": 159059,
-    "North America": 147571,
-    "Worldwide": 143992
+    "Europe & UK": 140574,
+    "North America": 151203,
+    "Worldwide": 152276
   },
   "avg_salaries_net": {
     "Greece": 1836,
-    "Europe & UK": 7952,
-    "North America": 8608,
-    "Worldwide": 8399
+    "Europe & UK": 7028,
+    "North America": 8820,
+    "Worldwide": 8882
   },
   "top_greek_companies": [
     {
@@ -20,14 +20,14 @@
       "url": "https://apply.workable.com/epignosis/"
     },
     {
-      "name": "Orfium",
-      "count": 3,
-      "url": "https://apply.workable.com/orfium/"
-    },
-    {
       "name": "Welcomepickups",
       "count": 3,
       "url": "https://apply.workable.com/welcomepickups/"
+    },
+    {
+      "name": "Orfium",
+      "count": 2,
+      "url": "https://apply.workable.com/orfium/"
     },
     {
       "name": "Ανώνυμη Ελληνική Εταιρεία",
@@ -49,76 +49,76 @@
     "Programming Languages": [
       {
         "skill": "Python",
-        "count": 131,
-        "percentage": 41.9,
+        "count": 121,
+        "percentage": 40.5,
         "trend": 0
       },
       {
         "skill": "SQL",
-        "count": 91,
-        "percentage": 29.1,
+        "count": 89,
+        "percentage": 29.8,
         "trend": 0
       },
       {
         "skill": "JavaScript",
-        "count": 57,
-        "percentage": 18.2,
+        "count": 59,
+        "percentage": 19.7,
         "trend": 0
       },
       {
         "skill": "Go",
-        "count": 42,
-        "percentage": 13.4,
+        "count": 37,
+        "percentage": 12.4,
         "trend": 0
       },
       {
         "skill": "C++",
-        "count": 24,
-        "percentage": 7.7,
+        "count": 18,
+        "percentage": 6.0,
         "trend": 0
       },
       {
         "skill": "Java",
         "count": 14,
-        "percentage": 4.5,
+        "percentage": 4.7,
         "trend": 0
       }
     ],
     "AI & Machine Learning": [
       {
         "skill": "RAG",
-        "count": 181,
-        "percentage": 57.8,
+        "count": 165,
+        "percentage": 55.2,
         "trend": 0
       },
       {
         "skill": "LLM",
-        "count": 65,
-        "percentage": 20.8,
+        "count": 66,
+        "percentage": 22.1,
         "trend": 0
       },
       {
         "skill": "PyTorch",
-        "count": 15,
-        "percentage": 4.8,
+        "count": 13,
+        "percentage": 4.3,
         "trend": 0
       },
       {
         "skill": "LangChain",
-        "count": 14,
-        "percentage": 4.5,
+        "count": 12,
+        "percentage": 4.0,
         "trend": 0
       },
       {
         "skill": "TensorFlow",
-        "count": 6,
-        "percentage": 1.9,
+        "count": 5,
+        "percentage": 1.7,
         "trend": 0
       },
       {
         "skill": "Scikit-Learn",
         "count": 5,
-        "percentage": 1.6,
+        "percentage": 1.7,
         "trend": 0
       },
       {
@@ -136,75 +136,75 @@
       {
         "skill": "NumPy",
         "count": 2,
-        "percentage": 0.6,
+        "percentage": 0.7,
         "trend": 0
       }
     ],
     "Cloud & MLOps": [
       {
         "skill": "Git",
-        "count": 121,
-        "percentage": 38.7,
+        "count": 115,
+        "percentage": 38.5,
         "trend": 0
       },
       {
         "skill": "AWS",
-        "count": 110,
-        "percentage": 35.1,
-        "trend": 0
-      },
-      {
-        "skill": "GCP",
-        "count": 32,
-        "percentage": 10.2,
+        "count": 108,
+        "percentage": 36.1,
         "trend": 0
       },
       {
         "skill": "Kubernetes",
-        "count": 30,
-        "percentage": 9.6,
+        "count": 36,
+        "percentage": 12.0,
+        "trend": 0
+      },
+      {
+        "skill": "GCP",
+        "count": 36,
+        "percentage": 12.0,
         "trend": 0
       },
       {
         "skill": "Azure",
-        "count": 27,
-        "percentage": 8.6,
+        "count": 30,
+        "percentage": 10.0,
         "trend": 0
       },
       {
         "skill": "Docker",
-        "count": 25,
-        "percentage": 8.0,
+        "count": 27,
+        "percentage": 9.0,
         "trend": 0
       },
       {
         "skill": "Snowflake",
-        "count": 20,
+        "count": 19,
         "percentage": 6.4,
         "trend": 0
       },
       {
-        "skill": "Tableau",
-        "count": 15,
-        "percentage": 4.8,
+        "skill": "Spark",
+        "count": 14,
+        "percentage": 4.7,
         "trend": 0
       },
       {
-        "skill": "Spark",
+        "skill": "Tableau",
         "count": 13,
-        "percentage": 4.2,
+        "percentage": 4.3,
         "trend": 0
       },
       {
         "skill": "Airflow",
         "count": 11,
-        "percentage": 3.5,
+        "percentage": 3.7,
         "trend": 0
       },
       {
         "skill": "Power BI",
-        "count": 9,
-        "percentage": 2.9,
+        "count": 8,
+        "percentage": 2.7,
         "trend": 0
       }
     ]
@@ -317,20 +317,6 @@
       "title": "Threat Analyst",
       "company": "Novibet",
       "url": "https://apply.workable.com/novibet/j/B4034687BF/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Associate Backend Engineer",
-      "company": "Orfium",
-      "url": "https://apply.workable.com/orfium/j/9BAA92DF73/",
       "region": "Greece",
       "location_raw": "Athens, Greece",
       "salary_raw": null,
