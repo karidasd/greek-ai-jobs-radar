@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-22 11:09",
-  "total_jobs_analyzed": 290,
+  "last_updated": "2026-12-23 11:15",
+  "total_jobs_analyzed": 293,
   "avg_salaries_eur": {
     "Greece": 25100,
-    "Europe & UK": 100385,
-    "North America": 171304,
-    "Worldwide": 109488
+    "Europe & UK": 106762,
+    "North America": 155389,
+    "Worldwide": 152822
   },
   "avg_salaries_net": {
     "Greece": 1255,
-    "Europe & UK": 5019,
-    "North America": 9992,
-    "Worldwide": 6386
+    "Europe & UK": 5338,
+    "North America": 9064,
+    "Worldwide": 8914
   },
   "top_greek_companies": [
     {
@@ -38,11 +38,6 @@
       "name": "Athens Tech Startup",
       "count": 1,
       "url": "https://www.google.com/search?q=Athens%20Tech%20Startup%20careers%20greece"
-    },
-    {
-      "name": "Novibet",
-      "count": 1,
-      "url": "https://apply.workable.com/novibet/"
     }
   ],
   "categories": {
@@ -50,51 +45,51 @@
       {
         "skill": "Python",
         "count": 105,
-        "percentage": 36.2,
+        "percentage": 35.8,
         "trend": 0
       },
       {
         "skill": "SQL",
-        "count": 79,
-        "percentage": 27.2,
+        "count": 90,
+        "percentage": 30.7,
         "trend": 0
       },
       {
         "skill": "Go",
         "count": 43,
-        "percentage": 14.8,
+        "percentage": 14.7,
         "trend": 0
       },
       {
         "skill": "JavaScript",
-        "count": 39,
-        "percentage": 13.4,
+        "count": 38,
+        "percentage": 13.0,
         "trend": 0
       },
       {
         "skill": "Java",
-        "count": 18,
-        "percentage": 6.2,
+        "count": 20,
+        "percentage": 6.8,
         "trend": 0
       },
       {
         "skill": "C++",
-        "count": 14,
-        "percentage": 4.8,
+        "count": 18,
+        "percentage": 6.1,
         "trend": 0
       }
     ],
     "AI & Machine Learning": [
       {
         "skill": "RAG",
-        "count": 164,
-        "percentage": 56.6,
+        "count": 174,
+        "percentage": 59.4,
         "trend": 0
       },
       {
         "skill": "LLM",
-        "count": 63,
-        "percentage": 21.7,
+        "count": 69,
+        "percentage": 23.5,
         "trend": 0
       },
       {
@@ -105,8 +100,8 @@
       },
       {
         "skill": "TensorFlow",
-        "count": 10,
-        "percentage": 3.4,
+        "count": 11,
+        "percentage": 3.8,
         "trend": 0
       },
       {
@@ -118,7 +113,7 @@
       {
         "skill": "Scikit-Learn",
         "count": 6,
-        "percentage": 2.1,
+        "percentage": 2.0,
         "trend": 0
       },
       {
@@ -143,68 +138,68 @@
     "Cloud & MLOps": [
       {
         "skill": "Git",
-        "count": 92,
+        "count": 93,
         "percentage": 31.7,
         "trend": 0
       },
       {
         "skill": "AWS",
-        "count": 79,
-        "percentage": 27.2,
+        "count": 89,
+        "percentage": 30.4,
         "trend": 0
       },
       {
         "skill": "Kubernetes",
-        "count": 41,
-        "percentage": 14.1,
+        "count": 46,
+        "percentage": 15.7,
         "trend": 0
       },
       {
         "skill": "GCP",
-        "count": 30,
-        "percentage": 10.3,
+        "count": 29,
+        "percentage": 9.9,
         "trend": 0
       },
       {
         "skill": "Azure",
-        "count": 28,
-        "percentage": 9.7,
+        "count": 27,
+        "percentage": 9.2,
         "trend": 0
       },
       {
         "skill": "Docker",
+        "count": 26,
+        "percentage": 8.9,
+        "trend": 0
+      },
+      {
+        "skill": "Spark",
         "count": 21,
         "percentage": 7.2,
         "trend": 0
       },
       {
-        "skill": "Snowflake",
-        "count": 17,
-        "percentage": 5.9,
-        "trend": 0
-      },
-      {
-        "skill": "Spark",
-        "count": 16,
-        "percentage": 5.5,
-        "trend": 0
-      },
-      {
         "skill": "Airflow",
-        "count": 14,
-        "percentage": 4.8,
+        "count": 20,
+        "percentage": 6.8,
+        "trend": 0
+      },
+      {
+        "skill": "Snowflake",
+        "count": 20,
+        "percentage": 6.8,
         "trend": 0
       },
       {
         "skill": "Tableau",
-        "count": 11,
-        "percentage": 3.8,
+        "count": 17,
+        "percentage": 5.8,
         "trend": 0
       },
       {
         "skill": "Power BI",
-        "count": 6,
-        "percentage": 2.1,
+        "count": 5,
+        "percentage": 1.7,
         "trend": 0
       }
     ]
@@ -303,20 +298,6 @@
       "title": "Senior Data Engineer",
       "company": "Epignosis",
       "url": "https://apply.workable.com/epignosis/j/E38DB16625/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Threat Analyst",
-      "company": "Novibet",
-      "url": "https://apply.workable.com/novibet/j/B4034687BF/",
       "region": "Greece",
       "location_raw": "Athens, Greece",
       "salary_raw": null,
