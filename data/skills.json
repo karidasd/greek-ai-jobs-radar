@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-30 11:38",
-  "total_jobs_analyzed": 288,
+  "last_updated": "2026-12-31 11:59",
+  "total_jobs_analyzed": 284,
   "avg_salaries_eur": {
-    "Greece": 26066,
-    "Europe & UK": 127456,
-    "North America": 143541,
-    "Worldwide": 86658
+    "Greece": 25100,
+    "Europe & UK": 112837,
+    "North America": 136743,
+    "Worldwide": 113648
   },
   "avg_salaries_net": {
-    "Greece": 1303,
-    "Europe & UK": 6372,
-    "North America": 8373,
-    "Worldwide": 5055
+    "Greece": 1255,
+    "Europe & UK": 5641,
+    "North America": 7976,
+    "Worldwide": 6629
   },
   "top_greek_companies": [
     {
@@ -49,64 +49,64 @@
     "Programming Languages": [
       {
         "skill": "Python",
-        "count": 127,
-        "percentage": 44.1,
+        "count": 132,
+        "percentage": 46.5,
         "trend": 0
       },
       {
         "skill": "SQL",
         "count": 99,
-        "percentage": 34.4,
+        "percentage": 34.9,
         "trend": 0
       },
       {
         "skill": "Go",
-        "count": 52,
-        "percentage": 18.1,
+        "count": 50,
+        "percentage": 17.6,
         "trend": 0
       },
       {
         "skill": "JavaScript",
-        "count": 41,
-        "percentage": 14.2,
+        "count": 48,
+        "percentage": 16.9,
         "trend": 0
       },
       {
         "skill": "C++",
-        "count": 23,
-        "percentage": 8.0,
+        "count": 26,
+        "percentage": 9.2,
         "trend": 0
       },
       {
         "skill": "Java",
         "count": 19,
-        "percentage": 6.6,
+        "percentage": 6.7,
         "trend": 0
       }
     ],
     "AI & Machine Learning": [
       {
         "skill": "RAG",
-        "count": 173,
-        "percentage": 60.1,
+        "count": 175,
+        "percentage": 61.6,
         "trend": 0
       },
       {
         "skill": "LLM",
-        "count": 64,
-        "percentage": 22.2,
+        "count": 62,
+        "percentage": 21.8,
         "trend": 0
       },
       {
         "skill": "PyTorch",
-        "count": 20,
-        "percentage": 6.9,
+        "count": 18,
+        "percentage": 6.3,
         "trend": 0
       },
       {
         "skill": "Hugging Face",
-        "count": 10,
-        "percentage": 3.5,
+        "count": 11,
+        "percentage": 3.9,
         "trend": 0
       },
       {
@@ -117,94 +117,94 @@
       },
       {
         "skill": "LangChain",
-        "count": 6,
-        "percentage": 2.1,
+        "count": 5,
+        "percentage": 1.8,
         "trend": 0
       },
       {
         "skill": "Scikit-Learn",
-        "count": 3,
-        "percentage": 1.0,
+        "count": 4,
+        "percentage": 1.4,
         "trend": 0
       },
       {
         "skill": "Pandas",
-        "count": 3,
-        "percentage": 1.0,
+        "count": 4,
+        "percentage": 1.4,
         "trend": 0
       },
       {
         "skill": "NumPy",
-        "count": 2,
-        "percentage": 0.7,
+        "count": 3,
+        "percentage": 1.1,
         "trend": 0
       }
     ],
     "Cloud & MLOps": [
       {
-        "skill": "AWS",
-        "count": 96,
-        "percentage": 33.3,
+        "skill": "Git",
+        "count": 93,
+        "percentage": 32.7,
         "trend": 0
       },
       {
-        "skill": "Git",
-        "count": 92,
-        "percentage": 31.9,
+        "skill": "AWS",
+        "count": 91,
+        "percentage": 32.0,
         "trend": 0
       },
       {
         "skill": "Kubernetes",
         "count": 47,
-        "percentage": 16.3,
+        "percentage": 16.5,
         "trend": 0
       },
       {
         "skill": "Snowflake",
-        "count": 30,
-        "percentage": 10.4,
-        "trend": 0
-      },
-      {
-        "skill": "Azure",
-        "count": 29,
-        "percentage": 10.1,
+        "count": 35,
+        "percentage": 12.3,
         "trend": 0
       },
       {
         "skill": "Spark",
-        "count": 25,
-        "percentage": 8.7,
-        "trend": 0
-      },
-      {
-        "skill": "GCP",
-        "count": 24,
-        "percentage": 8.3,
+        "count": 26,
+        "percentage": 9.2,
         "trend": 0
       },
       {
         "skill": "Docker",
         "count": 23,
-        "percentage": 8.0,
+        "percentage": 8.1,
+        "trend": 0
+      },
+      {
+        "skill": "Azure",
+        "count": 22,
+        "percentage": 7.7,
+        "trend": 0
+      },
+      {
+        "skill": "GCP",
+        "count": 20,
+        "percentage": 7.0,
         "trend": 0
       },
       {
         "skill": "Airflow",
-        "count": 16,
-        "percentage": 5.6,
+        "count": 19,
+        "percentage": 6.7,
         "trend": 0
       },
       {
         "skill": "Tableau",
-        "count": 15,
-        "percentage": 5.2,
+        "count": 13,
+        "percentage": 4.6,
         "trend": 0
       },
       {
         "skill": "Power BI",
         "count": 9,
-        "percentage": 3.1,
+        "percentage": 3.2,
         "trend": 0
       }
     ]
