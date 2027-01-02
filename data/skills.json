@@ -1,34 +1,19 @@
 {
-  "last_updated": "2027-01-01 12:20",
-  "total_jobs_analyzed": 277,
+  "last_updated": "2027-01-02 11:12",
+  "total_jobs_analyzed": 275,
   "avg_salaries_eur": {
     "Greece": 25100,
-    "Europe & UK": 113284,
-    "North America": 142094,
-    "Worldwide": 113770
+    "Europe & UK": 111372,
+    "North America": 139960,
+    "Worldwide": 122593
   },
   "avg_salaries_net": {
     "Greece": 1255,
-    "Europe & UK": 5664,
-    "North America": 8288,
-    "Worldwide": 6636
+    "Europe & UK": 5568,
+    "North America": 8164,
+    "Worldwide": 7151
   },
   "top_greek_companies": [
-    {
-      "name": "Epignosis",
-      "count": 5,
-      "url": "https://apply.workable.com/epignosis/"
-    },
-    {
-      "name": "Orfium",
-      "count": 3,
-      "url": "https://apply.workable.com/orfium/"
-    },
-    {
-      "name": "Welcomepickups",
-      "count": 2,
-      "url": "https://apply.workable.com/welcomepickups/"
-    },
     {
       "name": "Ανώνυμη Ελληνική Εταιρεία",
       "count": 1,
@@ -38,63 +23,58 @@
       "name": "Athens Tech Startup",
       "count": 1,
       "url": "https://www.google.com/search?q=Athens%20Tech%20Startup%20careers%20greece"
-    },
-    {
-      "name": "Skroutz",
-      "count": 1,
-      "url": "https://apply.workable.com/skroutz/"
     }
   ],
   "categories": {
     "Programming Languages": [
       {
         "skill": "Python",
-        "count": 114,
-        "percentage": 41.2,
+        "count": 112,
+        "percentage": 40.7,
         "trend": 0
       },
       {
         "skill": "SQL",
-        "count": 86,
-        "percentage": 31.0,
+        "count": 89,
+        "percentage": 32.4,
         "trend": 0
       },
       {
         "skill": "Go",
-        "count": 62,
-        "percentage": 22.4,
+        "count": 66,
+        "percentage": 24.0,
         "trend": 0
       },
       {
         "skill": "JavaScript",
-        "count": 40,
-        "percentage": 14.4,
+        "count": 48,
+        "percentage": 17.5,
         "trend": 0
       },
       {
         "skill": "C++",
-        "count": 21,
-        "percentage": 7.6,
+        "count": 23,
+        "percentage": 8.4,
         "trend": 0
       },
       {
         "skill": "Java",
-        "count": 18,
-        "percentage": 6.5,
+        "count": 19,
+        "percentage": 6.9,
         "trend": 0
       }
     ],
     "AI & Machine Learning": [
       {
         "skill": "RAG",
-        "count": 170,
-        "percentage": 61.4,
+        "count": 177,
+        "percentage": 64.4,
         "trend": 0
       },
       {
         "skill": "LLM",
-        "count": 54,
-        "percentage": 19.5,
+        "count": 60,
+        "percentage": 21.8,
         "trend": 0
       },
       {
@@ -105,14 +85,14 @@
       },
       {
         "skill": "LangChain",
-        "count": 7,
-        "percentage": 2.5,
+        "count": 8,
+        "percentage": 2.9,
         "trend": 0
       },
       {
         "skill": "TensorFlow",
-        "count": 6,
-        "percentage": 2.2,
+        "count": 7,
+        "percentage": 2.5,
         "trend": 0
       },
       {
@@ -123,8 +103,8 @@
       },
       {
         "skill": "Scikit-Learn",
-        "count": 3,
-        "percentage": 1.1,
+        "count": 4,
+        "percentage": 1.5,
         "trend": 0
       },
       {
@@ -142,57 +122,57 @@
     ],
     "Cloud & MLOps": [
       {
-        "skill": "AWS",
-        "count": 79,
-        "percentage": 28.5,
+        "skill": "Git",
+        "count": 88,
+        "percentage": 32.0,
         "trend": 0
       },
       {
-        "skill": "Git",
-        "count": 78,
-        "percentage": 28.2,
+        "skill": "AWS",
+        "count": 86,
+        "percentage": 31.3,
         "trend": 0
       },
       {
         "skill": "Kubernetes",
         "count": 44,
-        "percentage": 15.9,
+        "percentage": 16.0,
         "trend": 0
       },
       {
         "skill": "Snowflake",
-        "count": 27,
-        "percentage": 9.7,
+        "count": 28,
+        "percentage": 10.2,
         "trend": 0
       },
       {
         "skill": "Spark",
-        "count": 22,
-        "percentage": 7.9,
-        "trend": 0
-      },
-      {
-        "skill": "Docker",
-        "count": 19,
-        "percentage": 6.9,
+        "count": 25,
+        "percentage": 9.1,
         "trend": 0
       },
       {
         "skill": "Airflow",
-        "count": 19,
-        "percentage": 6.9,
+        "count": 24,
+        "percentage": 8.7,
         "trend": 0
       },
       {
-        "skill": "Azure",
-        "count": 17,
-        "percentage": 6.1,
+        "skill": "Docker",
+        "count": 20,
+        "percentage": 7.3,
         "trend": 0
       },
       {
         "skill": "GCP",
-        "count": 16,
-        "percentage": 5.8,
+        "count": 15,
+        "percentage": 5.5,
+        "trend": 0
+      },
+      {
+        "skill": "Azure",
+        "count": 14,
+        "percentage": 5.1,
         "trend": 0
       },
       {
@@ -242,160 +222,6 @@
         "AWS"
       ],
       "_score": 8
-    },
-    {
-      "title": "Senior Site Reliability Engineer (SSRE 1226)",
-      "company": "Skroutz",
-      "url": "https://apply.workable.com/skroutz/j/704024633D/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Engineering Team Lead",
-      "company": "Epignosis",
-      "url": "https://apply.workable.com/epignosis/j/3324557935/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Epignosis",
-      "url": "https://apply.workable.com/epignosis/j/1B8F37678D/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Principal Software Engineer",
-      "company": "Epignosis",
-      "url": "https://apply.workable.com/epignosis/j/1A0B66E97D/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Epignosis",
-      "url": "https://apply.workable.com/epignosis/j/7D027E513D/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Senior Data Engineer",
-      "company": "Epignosis",
-      "url": "https://apply.workable.com/epignosis/j/E38DB16625/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Associate Engineering Manager",
-      "company": "Orfium",
-      "url": "https://apply.workable.com/orfium/j/AC8C481709/",
-      "region": "Greece",
-      "location_raw": "Colombo, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Orfium",
-      "url": "https://apply.workable.com/orfium/j/3CDECDC5E8/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "IT Security Specialist",
-      "company": "Orfium",
-      "url": "https://apply.workable.com/orfium/j/A06AC2F93D/",
-      "region": "Greece",
-      "location_raw": "Colombo, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Revenue Management Analyst",
-      "company": "Welcomepickups",
-      "url": "https://apply.workable.com/welcomepickups/j/3346012F6E/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
-    },
-    {
-      "title": "Senior Full-Stack Software Engineer",
-      "company": "Welcomepickups",
-      "url": "https://apply.workable.com/welcomepickups/j/5CCDB1D795/",
-      "region": "Greece",
-      "location_raw": "Athens, Greece",
-      "salary_raw": null,
-      "salary_eur": null,
-      "salary_net_mo": null,
-      "skills": [
-        "Tech"
-      ],
-      "_score": 1
     }
   ]
 }
